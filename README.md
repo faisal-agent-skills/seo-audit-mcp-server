@@ -10,7 +10,7 @@ It checks the things that actually affect rankings and clicks: title tag, meta d
 ## Quick start (CLI)
 
 ```bash
-git clone https://github.com/akramfaisal969-gif/seo-audit-mcp-server.git
+git clone https://github.com/faisal-agent-skills/seo-audit-mcp-server.git
 cd seo-audit-mcp-server
 
 python -m seo_audit https://example.com
