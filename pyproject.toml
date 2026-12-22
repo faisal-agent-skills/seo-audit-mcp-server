@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seo-audit-mcp-server"
+version = "0.1.0"
+description = "Technical SEO audit tool as a CLI and MCP server for AI agents."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["seo", "mcp", "mcp-server", "ai-agent", "website-audit"]
+
+[project.optional-dependencies]
+mcp = ["mcp[cli]"]
+
+[project.scripts]
+seo-audit = "seo_audit.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["seo_audit*"]
